@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.catboost_info/
+.idea/
+.vscode/
+baseline_results/
+optimization_results/
+optimization_v2_results/
+
+# Assessment source files - keep private
+data/
+freight-rate-ml-assessment-1-.pdf
